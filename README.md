@@ -1,6 +1,6 @@
 ## Hi, I'm Arif Herdi 👋
 
-🚀 Fullstack Web Developer | Web Engineer | Analyst | Application Support at Pluxee Indonesia
+🚀 Fullstack Web Developer | Web Engineer | Analyst | Application Support
 
 ### 🛠️ Tech Stack
 - **Languages**: PHP, JavaScript, TypeScript, C#, VBA, Java, Golang
